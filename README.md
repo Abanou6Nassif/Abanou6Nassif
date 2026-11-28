@@ -30,6 +30,7 @@
 | Project | Stack | Description |
 |---|---|---|
 | [**Rabbit Shop**](https://rabbit-shop-black.vercel.app/) | MongoDB · Express · React · Node.js | Full-stack e-commerce app with cart, checkout, JWT auth, and an admin dashboard (CRUD for products, orders, users) |
+| [**The Wild Oasis**](https://the-wild-oasis-psi-neon.vercel.app/) | React · Supabase · Vite · Styled Components · TanStack Query | The Wild Oasis is a React-powered hotel operations dashboard for managing cabins, bookings, check-ins, and staff accounts. It uses Supabase for authentication and data storage, with dashboard analytics, filtering, sorting, and dark mode for streamlined hotel management. |
 | [**Q&A Platform API**](https://github.com/Abanou6Nassif/Node-js-project-) | Node.js · Express · MongoDB | Stack Overflow-style REST API with role-based access, OTP password reset, voting system, and Cloudinary uploads (team project) |
 | [**Italian Restaurant**](https://italian-restaurant-flax.vercel.app/) | Angular · TypeScript · CSS3 | Modern single-page restaurant site with component-based architecture |
 | [**Handmade Marketplace Clone**](https://dev-handmade-tm1.pantheonsite.io/) | WordPress · PHP · Custom Theme | Handmade goods marketplace with custom theme and plugin integrations |
